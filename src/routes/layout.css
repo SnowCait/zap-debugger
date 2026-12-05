@@ -19,6 +19,10 @@ main {
 header {
 	margin-bottom: 2rem;
 }
+header a {
+	color: #99f6e4;
+	text-decoration: underline;
+}
 .header-top {
 	display: flex;
 	flex-wrap: wrap;

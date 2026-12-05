@@ -53,6 +53,15 @@
 		</div>
 		<h1>NIP-57 Zap Debugger</h1>
 		<p>{m.page_intro()}</p>
+		<p>
+			{m.related_visualizer_intro()}
+			<a
+				href="https://hakkadaikon.github.io/zap-flow-visualizer/"
+				target="_blank"
+				rel="noopener noreferrer">Zap Flow Visualizer</a
+			>
+			{m.related_visualizer_note()}
+		</p>
 	</header>
 	<LnurlDiscoverySteps state={debuggerState} />
 	<ZapRequestSteps state={debuggerState} />

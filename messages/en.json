@@ -3,6 +3,8 @@
 	"language_label": "Language",
 	"page_eyebrow": "Protocol inspector",
 	"page_intro": "Run Lightning Address discovery one step at a time and inspect every intermediate value.",
+	"related_visualizer_intro": "Learn how Zaps work:",
+	"related_visualizer_note": "(Japanese)",
 	"page_meta_description": "Inspect Lightning Address discovery for NIP-57 zaps",
 	"validate_lightning_address": "Validate Lightning Address",
 	"resolve_endpoint": "Resolve LNURL-pay endpoint",
