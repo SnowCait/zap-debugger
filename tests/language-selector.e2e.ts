@@ -16,6 +16,16 @@ async function expectLocale(page: Page, locale: Locale) {
 	).toHaveValue(locale);
 	await expect(page.locator('html')).toHaveAttribute('lang', locale);
 	await expect(page.locator('html')).toHaveAttribute('dir', 'ltr');
+	const link = page.getByRole('link', { name: 'Zap Flow Visualizer', exact: true });
+	await expect(link).toBeVisible();
+	await expect(link).toHaveAttribute('href', 'https://hakkadaikon.github.io/zap-flow-visualizer/');
+	await expect(link).toHaveAttribute('target', '_blank');
+	await expect(link.locator('..')).toHaveText(
+		locale === 'ja'
+			? 'Zap の仕組みを学ぶ: Zap Flow Visualizer'
+			: 'Learn how Zaps work: Zap Flow Visualizer (Japanese)',
+		{ useInnerText: true }
+	);
 }
 
 const cases = [

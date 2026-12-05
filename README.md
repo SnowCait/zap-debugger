@@ -2,6 +2,10 @@
 
 A step-by-step debugger for NIP-57 Lightning Zaps.
 
+## Related projects
+
+- [Zap Flow Visualizer](https://hakkadaikon.github.io/zap-flow-visualizer/)
+
 ## Development
 
 ```sh

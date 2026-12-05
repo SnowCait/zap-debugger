@@ -3,6 +3,8 @@
 	"language_label": "言語",
 	"page_eyebrow": "プロトコルインスペクター",
 	"page_intro": "Lightning Address の解決をステップごとに実行し、各段階の値を確認できます。",
+	"related_visualizer_intro": "Zap の仕組みを学ぶ:",
+	"related_visualizer_note": "",
 	"page_meta_description": "NIP-57 Zap のための Lightning Address の解決処理を確認します",
 	"validate_lightning_address": "Lightning Address を検証",
 	"resolve_endpoint": "LNURL-pay エンドポイントを解決",
